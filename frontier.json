@@ -1,0 +1,12 @@
+{
+  "slug": "richmond-audit",
+  "nodeId": "richmond-audit",
+  "title": "Richmond spending audit",
+  "shortLabel": "Richmond audit",
+  "question": "Where does Richmond's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-richmond-audit",
+  "benchmarkToolsSha": null
+}
